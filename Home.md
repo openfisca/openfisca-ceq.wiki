@@ -30,7 +30,7 @@ market_income = (
 - Other (add more rows if needed)
 
 ```python
-market_income_plus_pensions = market income + pensions - contributions_pensions
+market_income_plus_pensions = market_income + pensions - contributions_pensions
 ```
 
 # net market income= market income + pensions - (direct taxes and contributions to social security that are not directed to old-age pensions)
