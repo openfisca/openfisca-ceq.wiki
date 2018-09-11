@@ -26,7 +26,7 @@ market_income = (
 - Total contributions to social security for old-age pensions (`contributions_pensions`)
   - Employer contributions to social security for old-age pensions (`employer_contributions_pensions`)
   - Employee contributions to social security for old-age pensions (`employee_contributions_pensions`)
-  - Self-employed contributions to social security for old-age pensions (`self_employed_contribution_old_age_pension`)
+  - Self-employed contributions to social security for old-age pensions (`self_employed_contributions_pensions`)
 - Other (add more rows if needed)
 
 ```python
