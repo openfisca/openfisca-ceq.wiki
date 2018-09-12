@@ -92,7 +92,8 @@ net_market_income = market_income_plus_pensions - direct_taxes + contributions_h
       - Other social insurance transfers different from old-age pensions (add more rows if needed)
 
 ```python
-direct_transfers = social_assistance + social_insurance
+social_assistance = cash_transfers + noncontributory_pensions + near_cash_transfers
+direct_transfers = social_assistance + social_insurance 
 gross_income = market_income_plus_pensions + direct_transfert
 ```
 
