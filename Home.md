@@ -80,12 +80,13 @@ net_market_income = market_income_plus_pensions - direct_taxes + contributions_h
 ```
 
 # gross income = market income plus pensions + direct transfers
+
 - Social Protection (`direct_transfers`)
    - Social Assistance (`social_assistance`)
-     - Conditional and Unconditional Cash Transfers
+     - Conditional and Unconditional Cash Transfers (`cash_transfers`)
         - ADD one row per program analyzed
-     - Noncontributory Pensions
-     - Near Cash Transfers (Food, School Uniforms, etc.)
+     - Noncontributory Pensions (`noncontributory_pensions`)
+     - Near Cash Transfers (Food, School Uniforms, etc.)  (`near_cash_transfers`)
        - Add one row per program analyzed
    - Social Insurance (`social_insurance`)
       - Other social insurance transfers different from old-age pensions (add more rows if needed)
