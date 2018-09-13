@@ -76,7 +76,7 @@ other_contributions = (
     + self_employed_other_contributions
     )
 
-net_market_income = market_income_plus_pensions - direct_taxes + contributions_health + other_contributions)
+net_market_income = market_income_plus_pensions - (direct_taxes + contributions_health + other_contributions)
 ```
 
 # gross income = market income plus pensions + direct transfers
