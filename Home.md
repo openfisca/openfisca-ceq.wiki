@@ -37,7 +37,7 @@ market_income_plus_pensions = market_income + pensions - contributions_pensions
 
 - Direct Taxes (`direct_taxes`)
   - Personal Income Tax (`personal_income_tax`)
-  - Corporate Income Tax (`corporate_income_tax`)
+  - Corporate Income Tax (`corporate_income_tax`) 
   - Payroll Tax (`payroll_tax`)
   - Taxes on Property (`property_tax`)
   - Other (add more rows if needed) (`other_taxes`)
