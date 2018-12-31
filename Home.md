@@ -179,3 +179,10 @@ in_kind_transfers = (
 
 final_income = consumable_income + in_kind_transfers
 ```
+
+# Issues : market income
+
+What should we do with corporate_income_tax ? 
+  - simple for the self-employed
+  - distribute macro aggregate using distribution of capital income in the survey (?)
+
